@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RSVP | Aarav & Priya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/rsvp.css">
+</head>
+<body>
+  <div class="watermark">
+    AAVAHAN 
+</div>
+
+  <!-- HEADER dark -->
+  <header class="site-header site-header--dark" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">A<span class="logo-divider">|</span>P</a>
+      <nav class="nav-links">
+        <a href="index.html"     class="nav-link">HOME</a>
+        <a href="our-story.html" class="nav-link">OUR STORY</a>
+        <a href="events.html"    class="nav-link">EVENTS</a>
+        <a href="gallery.html"   class="nav-link">GALLERY</a>
+        <a href="venue.html"     class="nav-link">VENUE</a>
+        <a href="rsvp.html"      class="nav-link active">RSVP</a>
+      </nav>
+      <button class="btn-music" id="musicBtn">PLAY MUSIC <span class="music-note">♪</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html"     class="nav-link">HOME</a>
+      <a href="our-story.html" class="nav-link">OUR STORY</a>
+      <a href="events.html"    class="nav-link">EVENTS</a>
+      <a href="gallery.html"   class="nav-link">GALLERY</a>
+      <a href="venue.html"     class="nav-link">VENUE</a>
+      <a href="rsvp.html"      class="nav-link active">RSVP</a>
+    </div>
+  </header>
+
+  <!-- ══ RSVP PAGE ══ -->
+  <main class="rp-page">
+
+    <!-- Header -->
+    <div class="rp-header">
+      <h1 class="rp-title" id="rpTitle">KINDLY RSVP</h1>
+      <div class="rp-ornament" id="rpOrn">
+        <span class="rp-orn-line"></span>
+        <span class="rp-orn-icon">&#10022;</span>
+        <span class="rp-orn-line"></span>
+      </div>
+      <p  class="rp-sub"  id="rpSub">Your presence will make our day even more special.</p>
+      <span class="rp-heart" id="rpHeart">&#9825;</span>
+    </div>
+
+    <!-- ── FORM CARD ── -->
+    <div class="rp-form-wrap">
+      <!-- Floral corners on the form section -->
+      <div class="rp-floral-tl"><img src="images/floral-left.png"  alt=""/></div>
+      <div class="rp-floral-br"><img src="images/floral-right.png" alt=""/></div>
+
+      <div class="rp-form-card rp-anim-up" id="rpCard">
+        <form id="rsvpForm" novalidate>
+
+          <!-- Full Name -->
+          <div class="rp-field">
+            <label class="rp-label">FULL NAME</label>
+            <input type="text" class="rp-input" placeholder="Enter your full name" required/>
+          </div>
+
+          <!-- Email + Phone row -->
+          <div class="rp-row">
+            <div class="rp-field">
+              <label class="rp-label">EMAIL ADDRESS</label>
+              <input type="email" class="rp-input" placeholder="Enter your email"/>
+            </div>
+            <div class="rp-field">
+              <label class="rp-label">PHONE NUMBER</label>
+              <input type="tel" class="rp-input" placeholder="Enter your phone number"/>
+            </div>
+          </div>
+
+          <!-- Attendance + Guests row -->
+          <div class="rp-row">
+            <div class="rp-field">
+              <label class="rp-label">WILL YOU ATTEND?</label>
+              <div class="rp-radios">
+                <label class="rp-radio-label">
+                  <input type="radio" name="attend" value="yes" checked/>
+                  <span class="rp-radio-custom"></span>
+                  Yes, I'll be there!
+                </label>
+                <label class="rp-radio-label">
+                  <input type="radio" name="attend" value="no"/>
+                  <span class="rp-radio-custom"></span>
+                  Sorry, can't make it.
+                </label>
+              </div>
+            </div>
+            <div class="rp-field">
+              <label class="rp-label">NUMBER OF GUESTS</label>
+              <div class="rp-select-wrap">
+                <select class="rp-input rp-select">
+                  <option value="" disabled selected>Number of guests</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5+</option>
+                </select>
+                <span class="rp-select-arrow">&#8964;</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div class="rp-field">
+            <label class="rp-label">ANY MESSAGE FOR THE COUPLE?</label>
+            <textarea class="rp-input rp-textarea" placeholder="Write your wishes..."></textarea>
+          </div>
+
+          <!-- Submit -->
+          <div class="rp-submit-wrap">
+            <button type="submit" class="rp-submit-btn" id="rpSubmitBtn">
+              SEND RSVP &nbsp;&#9825;
+            </button>
+          </div>
+
+        </form>
+      </div><!-- /rp-form-card -->
+    </div>
+
+    <!-- ── QUOTE BELOW FORM ── -->
+    <div class="rp-quote rp-sr-up">
+      <span class="rp-quote-mark">"</span>
+      <p class="rp-quote-text">
+        We can't wait to celebrate<br>
+        this beautiful day with you!
+      </p>
+      <span class="rp-quote-heart">&#9825;</span>
+    </div>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-floral-left"><img src="images/footer-floral-left.png" alt=""/></div>
+    <div class="footer-inner">
+      <div class="footer-col footer-nav rp-sr-up" style="--d:0.2s">
+        <p class="footer-col-title">NAVIGATION</p>
+        <a href="index.html">Home</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="venue.html">Venue</a>
+        <a href="rsvp.html">RSVP</a>
+      </div>
+      <div class="footer-col footer-center rp-sr-up" style="--d:0s">
+        <div class="footer-logo">A<span>|</span>P</div>
+        <p class="footer-names">AARAV &amp; PRIYA</p>
+        <p class="footer-date">20 . 12 . 2026</p>
+        <div class="footer-heart">&#9825;</div>
+        <p class="footer-social-title">STAY CONNECTED</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="20" height="12" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-contact rp-sr-up" style="--d:0.4s">
+        <p class="footer-col-title">GET IN TOUCH</p>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.92 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.99 5.99l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>hello@aaravpriya.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Bangalore, India</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-floral-right"><img src="images/footer-floral-right.png" alt=""/></div>
+    <div class="footer-bottom"><p>© 2026 Aarav &amp; Priya. All Rights Reserved.</p></div>
+  <section class="aavahan-promo">
+    <h2>✨ Crafted by AAVAHAN Digital</h2>
+
+    <p>
+        We specialize in creating elegant digital experiences for life's
+        special moments.
+    </p>
+
+    <div class="services-list">
+        <span>💍 Wedding Websites</span>
+        <span>🎉 Engagement Invitations</span>
+        <span>🏠 Housewarming Invitations</span>
+        <span>👶 Baby Shower Invitations</span>
+        <span>🎥 Invitation Videos</span>
+        <span>📱 Digital Invitations</span>
+    </div>
+</section>
+  </footer>
+
+  <audio id="bgMusic" loop><source src="audio/wedding-music.mp3" type="audio/mpeg"></audio>
+  <script src="js/main.js"></script>
+  <script src="js/rsvp.js"></script>
+  <a href="https://www.instagram.com/aavahan.digital"
+   target="_blank"
+   class="aavahan-float">
+   ✨ Create Your Invitation Website
+</a>
+</body>
+</html>

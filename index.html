@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aarav & Priya | Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <div class="watermark">
+    AAVAHAN 
+</div>
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header class="site-header site-header--light" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">A<span class="logo-divider">|</span>P</a>
+      <nav class="nav-links">
+        <a href="index.html"      class="nav-link active">HOME</a>
+        <a href="our-story.html"  class="nav-link">OUR STORY</a>
+        <a href="events.html"     class="nav-link">EVENTS</a>
+        <a href="gallery.html"    class="nav-link">GALLERY</a>
+        <a href="venue.html"      class="nav-link">VENUE</a>
+        <a href="rsvp.html"       class="nav-link">RSVP</a>
+      </nav>
+      <button class="btn-music" id="musicBtn">PLAY MUSIC <span class="music-note">♪</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html"      class="nav-link active">HOME</a>
+      <a href="our-story.html"  class="nav-link">OUR STORY</a>
+      <a href="events.html"     class="nav-link">EVENTS</a>
+      <a href="gallery.html"    class="nav-link">GALLERY</a>
+      <a href="venue.html"      class="nav-link">VENUE</a>
+      <a href="rsvp.html"       class="nav-link">RSVP</a>
+    </div>
+  </header>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="hero">
+
+    <!-- Lake background — slow Ken Burns zoom -->
+    <div class="hero-bg">
+      <img src="images/hero-bg.jpg" alt="Lake background" class="hero-img" id="heroBg" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Couple image — rises from bottom.
+         PLACE YOUR COUPLE CUT-OUT OR PORTRAIT HERE.
+         Recommended: a PNG with transparent/soft bottom edge,
+         or a full photo — it sits at the bottom-center of the hero. -->
+    <div class="hero-couple" id="heroCoupleImg">
+      <img src="images/hero-couple1.png" alt="Aarav and Priya" />
+    </div>
+
+    <!-- "A Love Story in the Making" — fades in first, then out -->
+    <div class="hero-intro-text" id="heroIntroText">
+      <span class="intro-line-1">A Love Story</span>
+      <span class="intro-line-2">In The Making</span>
+    </div>
+
+    <!-- All the text content — revealed one by one -->
+    <div class="hero-content" id="heroContent">
+      <p class="hero-sub"     id="heroSub">TOGETHER WITH THEIR FAMILIES</p>
+
+      <h1 class="hero-title"  id="heroTitle">
+        <span class="hero-name">AARAV</span>
+        <span class="hero-and-row">
+          <span class="hero-line"></span>
+          <em class="hero-and">and</em>
+          <span class="hero-line"></span>
+        </span>
+        <span class="hero-name">PRIYA</span>
+      </h1>
+
+      <p class="hero-invite"  id="heroInvite">INVITE YOU TO CELEBRATE THEIR WEDDING</p>
+
+      <div class="hero-date"  id="heroDate">
+        <span>20</span><span class="date-sep">|</span>
+        <span>12</span><span class="date-sep">|</span>
+        <span>2026</span>
+      </div>
+
+      <p class="hero-location" id="heroLocation">BANGALORE, INDIA</p>
+
+      <!-- Decorative divider — lines draw outward from centre -->
+      <div class="hero-divider" id="heroDivider">
+        <span class="divider-line divider-line--l"></span>
+        <span class="divider-ornament">❦</span>
+        <span class="divider-line divider-line--r"></span>
+      </div>
+    </div>
+
+    <!-- Scroll cue — appears last, bounces forever -->
+    <a href="#countdown" class="hero-scroll" id="heroScroll">
+      <span class="scroll-chevron">&#8964;</span>
+    </a>
+
+  </section>
+
+  <!-- ══════════════ COUNTDOWN ══════════════ -->
+  <section class="countdown-section" id="countdown">
+    <div class="floral-left">
+      <img src="images/floral-left.png" alt="" class="floral-decor" />
+    </div>
+
+    <p class="section-label sr-up">COUNTING DOWN TO OUR BIG DAY</p>
+    <div class="gold-ornament sr-up" style="--d:0.15s">&#10022;</div>
+
+    <!-- Flip-clock style countdown -->
+    <div class="flip-clock" id="flipClock">
+
+      <div class="flip-unit sr-up" style="--d:0.2s" id="fu-days">
+        <div class="flip-card" id="fc-days">
+          <div class="flip-top"    id="ft-days-top"><span id="fd-top">000</span></div>
+          <div class="flip-bottom" id="ft-days-bot"><span id="fd-bot">000</span></div>
+          <div class="flip-fold"   id="ff-days">
+            <div class="fold-top"><span id="ff-days-t">000</span></div>
+            <div class="fold-bot"><span id="ff-days-b">000</span></div>
+          </div>
+        </div>
+        <p class="flip-label">DAYS</p>
+      </div>
+
+      <div class="flip-colon sr-up" style="--d:0.3s">:</div>
+
+      <div class="flip-unit sr-up" style="--d:0.35s" id="fu-hours">
+        <div class="flip-card" id="fc-hours">
+          <div class="flip-top"    id="ft-hours-top"><span id="fh-top">00</span></div>
+          <div class="flip-bottom" id="ft-hours-bot"><span id="fh-bot">00</span></div>
+          <div class="flip-fold"   id="ff-hours">
+            <div class="fold-top"><span id="ff-hours-t">00</span></div>
+            <div class="fold-bot"><span id="ff-hours-b">00</span></div>
+          </div>
+        </div>
+        <p class="flip-label">HOURS</p>
+      </div>
+
+      <div class="flip-colon sr-up" style="--d:0.45s">:</div>
+
+      <div class="flip-unit sr-up" style="--d:0.5s" id="fu-minutes">
+        <div class="flip-card" id="fc-minutes">
+          <div class="flip-top"    id="ft-min-top"><span id="fm-top">00</span></div>
+          <div class="flip-bottom" id="ft-min-bot"><span id="fm-bot">00</span></div>
+          <div class="flip-fold"   id="ff-minutes">
+            <div class="fold-top"><span id="ff-min-t">00</span></div>
+            <div class="fold-bot"><span id="ff-min-b">00</span></div>
+          </div>
+        </div>
+        <p class="flip-label">MINUTES</p>
+      </div>
+
+      <div class="flip-colon sr-up" style="--d:0.6s">:</div>
+
+      <div class="flip-unit sr-up" style="--d:0.65s" id="fu-seconds">
+        <div class="flip-card" id="fc-seconds">
+          <div class="flip-top"    id="ft-sec-top"><span id="fs-top">00</span></div>
+          <div class="flip-bottom" id="ft-sec-bot"><span id="fs-bot">00</span></div>
+          <div class="flip-fold"   id="ff-seconds">
+            <div class="fold-top"><span id="ff-sec-t">00</span></div>
+            <div class="fold-bot"><span id="ff-sec-b">00</span></div>
+          </div>
+        </div>
+        <p class="flip-label">SECONDS</p>
+      </div>
+
+    </div><!-- /flip-clock -->
+  </section>
+
+  <!-- ══════════════ OUR STORY ══════════════ -->
+  <section class="home-story-section" id="storySection">
+    <!-- Text slides in from LEFT -->
+    <div class="home-story-left sr-left">
+      <p class="story-tag">OUR STORY</p>
+      <h2 class="story-heading">Two Souls, One Journey</h2>
+      <p class="story-text">
+        From the moment our paths crossed,<br>
+        something felt different.<br>
+        Today, we begin forever.
+      </p>
+      <a href="our-story.html" class="btn-outline sr-up" style="--d:0.4s">READ OUR STORY &nbsp;&#8594;</a>
+    </div>
+    <!-- Images slide in from RIGHT -->
+    <div class="home-story-right sr-right">
+      <div class="story-gallery">
+        <div class="story-img-large">
+          <img src="images/story-arch.jpg" alt="Couple at arch" />
+        </div>
+        <div class="story-img-stack">
+          <div class="story-img-top">
+            <img src="images/couple-close.jpg" alt="Couple close" />
+          </div>
+          <div class="story-img-bottom">
+            <img src="images/bouquet.jpg" alt="Bouquet" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENTS ══════════════ -->
+  <section class="home-events-section" id="eventsSection">
+    <p class="section-label sr-up">WEDDING EVENTS</p>
+    <div class="gold-ornament sr-up" style="--d:0.12s">&#10022;</div>
+    <div class="events-grid">
+      <div class="event-card sr-up" style="--d:0.1s">
+        <div class="event-icon">
+          <svg viewBox="0 0 60 60" fill="none" width="48" height="48">
+            <circle cx="30" cy="30" r="29" stroke="#b8942a" stroke-width="1"/>
+            <text x="50%" y="57%" text-anchor="middle" fill="#b8942a" font-size="22" font-family="serif">✿</text>
+          </svg>
+        </div>
+        <h3 class="event-name">MEHENDI</h3>
+        <p class="event-date">18 DEC 2026</p>
+        <p class="event-time">10:00 AM ONWARDS</p>
+      </div>
+      <div class="event-card sr-up" style="--d:0.25s">
+        <div class="event-icon">
+          <svg viewBox="0 0 60 60" fill="none" width="48" height="48">
+            <circle cx="30" cy="30" r="29" stroke="#b8942a" stroke-width="1"/>
+            <text x="50%" y="57%" text-anchor="middle" fill="#b8942a" font-size="18" font-family="serif">♪</text>
+          </svg>
+        </div>
+        <h3 class="event-name">SANGEET</h3>
+        <p class="event-date">19 DEC 2026</p>
+        <p class="event-time">07:00 PM ONWARDS</p>
+      </div>
+      <div class="event-card sr-up" style="--d:0.4s">
+        <div class="event-icon">
+          <svg viewBox="0 0 60 60" fill="none" width="48" height="48">
+            <circle cx="30" cy="30" r="29" stroke="#b8942a" stroke-width="1"/>
+            <text x="50%" y="57%" text-anchor="middle" fill="#b8942a" font-size="16" font-family="serif">⚭</text>
+          </svg>
+        </div>
+        <h3 class="event-name">WEDDING</h3>
+        <p class="event-date">20 DEC 2026</p>
+        <p class="event-time">10:30 AM ONWARDS</p>
+      </div>
+      <div class="event-card sr-up" style="--d:0.55s">
+        <div class="event-icon">
+          <svg viewBox="0 0 60 60" fill="none" width="48" height="48">
+            <circle cx="30" cy="30" r="29" stroke="#b8942a" stroke-width="1"/>
+            <text x="50%" y="57%" text-anchor="middle" fill="#b8942a" font-size="14" font-family="serif">⛾</text>
+          </svg>
+        </div>
+        <h3 class="event-name">RECEPTION</h3>
+        <p class="event-date">20 DEC 2026</p>
+        <p class="event-time">07:00 PM ONWARDS</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ VENUE ══════════════ -->
+  <section class="home-venue-section" id="venueSection">
+    <div class="floral-right-venue">
+      <img src="images/floral-right.png" alt="" class="floral-decor" />
+    </div>
+    <div class="home-venue-left sr-left">
+      <p class="story-tag">VENUE</p>
+      <h2 class="venue-heading">The Leela Palace</h2>
+      <p class="venue-address">
+        23, Old Airport Road,<br>
+        Bangalore - 560008, India
+      </p>
+      <a href="venue.html" class="btn-outline btn-outline--venue sr-up" style="--d:0.35s">VIEW ON MAP &nbsp;&#128205;</a>
+    </div>
+    <div class="home-venue-right sr-right">
+      <div class="map-container">
+        <iframe
+          src="https://maps.google.com/maps?q=The+Leela+Palace+Bangalore&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="320" style="border:0;border-radius:4px;" allowfullscreen="" loading="lazy"
+          title="The Leela Palace Map">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FINAL QUOTE ══════════════ -->
+  <section class="final-quote-section" id="finalQuoteSection">
+    <div class="final-quote-inner sr-fade" id="finalQuoteInner">
+      <span class="final-quote-mark">"</span>
+      <p class="final-quote-text">And so,<br>a new chapter begins...</p>
+      <span class="final-quote-line"></span>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-floral-left">
+      <img src="images/footer-floral-left.png" alt="" />
+    </div>
+    <div class="footer-inner">
+      <div class="footer-col footer-nav sr-up" style="--d:0.2s">
+        <p class="footer-col-title">NAVIGATION</p>
+        <a href="index.html">Home</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="venue.html">Venue</a>
+        <a href="rsvp.html">RSVP</a>
+      </div>
+      <div class="footer-col footer-center sr-up" style="--d:0s">
+        <div class="footer-logo">A<span>|</span>P</div>
+        <p class="footer-names">AARAV &amp; PRIYA</p>
+        <p class="footer-date">20 . 12 . 2026</p>
+        <div class="footer-heart">&#9825;</div>
+        <p class="footer-social-title">STAY CONNECTED</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon sr-scale" style="--d:0.45s" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" class="social-icon sr-scale" style="--d:0.57s" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
+            </svg>
+          </a>
+          <a href="#" class="social-icon sr-scale" style="--d:0.69s" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="6" width="20" height="12" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" class="social-icon sr-scale" style="--d:0.81s" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-contact sr-up" style="--d:0.4s">
+        <p class="footer-col-title">GET IN TOUCH</p>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.92 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.99 5.99l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>hello@aaravpriya.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Bangalore, India</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-floral-right">
+      <img src="images/footer-floral-right.png" alt="" />
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Aarav &amp; Priya. All Rights Reserved.</p>
+    </div>
+    <section class="aavahan-promo">
+    <h2>✨ Crafted by AAVAHAN Digital</h2>
+
+    <p>
+        We specialize in creating elegant digital experiences for life's
+        special moments.
+    </p>
+
+    <div class="services-list">
+        <span>💍 Wedding Websites</span>
+        <span>🎉 Engagement Invitations</span>
+        <span>🏠 Housewarming Invitations</span>
+        <span>👶 Baby Shower Invitations</span>
+        <span>🎥 Invitation Videos</span>
+        <span>📱 Digital Invitations</span>
+    </div>
+</section>
+  </footer>
+
+  <audio id="bgMusic" loop>
+    <source src="audio/until_I_Found_You.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+  <a href="https://www.instagram.com/aavahan.digital"
+   target="_blank"
+   class="aavahan-float">
+   ✨ Create Your Invitation Website
+</a>
+</body>
+</html>

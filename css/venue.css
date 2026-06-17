@@ -1,0 +1,253 @@
+/* ===================================================
+   venue.css  —  wedding-website/css/venue.css
+=================================================== */
+
+body { opacity:0; transition:opacity 0.55s ease; }
+body.page-ready { opacity:1; }
+body.page-out   { opacity:0!important; transition:opacity 0.45s ease!important; }
+
+/* ─── PAGE ──────────────────────────────────────── */
+.vn-page {
+  background: var(--cream);
+  padding-top: var(--header-h);
+  padding-bottom: 0;
+}
+
+/* ─── HEADER ────────────────────────────────────── */
+.vn-header {
+  text-align: center;
+  padding: 56px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.vn-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  color: var(--text-dark);
+  line-height: 1;
+  opacity: 0;
+  transform: translateY(-28px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1) 0.2s,
+              transform 0.9s cubic-bezier(0.22,1,0.36,1) 0.2s;
+}
+.vn-title.show { opacity:1; transform:translateY(0); }
+
+.vn-ornament {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.5s ease 0.8s;
+}
+.vn-ornament.show { opacity:1; }
+.vn-orn-line {
+  display: block; height:1px; background:var(--gold);
+  width:0; transition: width 0.9s cubic-bezier(0.22,1,0.36,1) 0.85s;
+}
+.vn-ornament.show .vn-orn-line { width:44px; }
+.vn-orn-icon {
+  font-size:0.9rem; color:var(--gold);
+  opacity:0; transition: opacity 0.5s ease 1.5s;
+}
+.vn-ornament.show .vn-orn-icon { opacity:1; }
+
+.vn-sub {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--text-light);
+  letter-spacing: 0.04em;
+  opacity: 0;
+  transition: opacity 0.8s ease 0.9s;
+}
+.vn-sub.show { opacity:1; }
+
+/* ─── DETAIL ROW: photo left · info right ──────── */
+.vn-detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 40px 40px;
+}
+
+/* Photo */
+.vn-photo {
+  flex: 0 0 auto;
+  width: 380px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.vn-photo img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Info */
+.vn-info {
+  flex: 1;
+  min-width: 0;
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vn-name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: var(--text-dark);
+  line-height: 1.1;
+}
+.vn-pin {
+  font-size: 1rem;
+  color: var(--gold);
+  display: block;
+}
+.vn-addr {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  line-height: 1.85;
+  color: var(--text-mid);
+}
+
+/* Amenities — 2 columns of 2 */
+.vn-amenities {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 18px 32px;
+  justify-content: start;
+  margin-top: 8px;
+}
+.vn-amenity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+.vn-amenity-icon {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(184,148,42,0.3);
+  background: var(--cream-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.vn-amenity span {
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ── Animations ── */
+.vn-anim-left {
+  opacity: 0;
+  transform: translateX(-60px) scale(0.97);
+  transition: opacity 1.0s cubic-bezier(0.22,1,0.36,1) 0.2s,
+              transform 1.0s cubic-bezier(0.22,1,0.36,1) 0.2s;
+}
+.vn-anim-left.show { opacity:1; transform:translateX(0) scale(1); }
+
+.vn-anim-right {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 1.0s cubic-bezier(0.22,1,0.36,1) 0.38s,
+              transform 1.0s cubic-bezier(0.22,1,0.36,1) 0.38s;
+}
+.vn-anim-right.show { opacity:1; transform:translateX(0); }
+
+/* ─── MAP ───────────────────────────────────────── */
+.vn-map-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 40px 8px;
+}
+.vn-map-wrap iframe { border-radius:6px; }
+
+/* ─── GET DIRECTIONS ────────────────────────────── */
+.vn-dir-wrap {
+  text-align: center;
+  padding: 28px 40px 60px;
+  position: relative;
+}
+.vn-floral-left {
+  position: absolute;
+  left: 10px; bottom: 0;
+  width: 140px;
+  opacity: 0.26;
+  pointer-events: none;
+}
+.vn-floral-left img { object-fit:contain; }
+.vn-floral-right {
+  position: absolute;
+  right: 10px; bottom: 0;
+  width: 140px;
+  opacity: 0.26;
+  pointer-events: none;
+  transform: scaleX(-1);
+}
+.vn-floral-right img { object-fit:contain; }
+
+.vn-dir-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  background: transparent;
+  border: 1.5px solid rgba(184,148,42,0.5);
+  padding: 14px 40px;
+  border-radius: 2px;
+  transition: all 0.25s;
+}
+.vn-dir-btn:hover { border-color:var(--gold); color:var(--gold); }
+
+/* ─── SCROLL-REVEAL ─────────────────────────────── */
+.vn-sr-up {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1) var(--d,0s),
+              transform 0.9s cubic-bezier(0.22,1,0.36,1) var(--d,0s);
+}
+.vn-sr-up.visible { opacity:1; transform:translateY(0); }
+
+/* ─── RESPONSIVE ────────────────────────────────── */
+@media (max-width: 768px) {
+  .vn-header { padding:40px 24px 28px; }
+  .vn-detail-row {
+    flex-direction: column;
+    padding: 0 24px 32px;
+    gap: 24px;
+  }
+  .vn-photo { width:100%; }
+  .vn-photo img { height:240px; }
+  .vn-map-wrap { padding:0 24px 8px; }
+  .vn-dir-wrap  { padding:24px 24px 48px; }
+  .vn-amenities { grid-template-columns:repeat(2,1fr); gap:14px 20px; }
+
+  .vn-anim-left, .vn-anim-right {
+    transform: translateY(28px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .vn-anim-left.show, .vn-anim-right.show {
+    transform: translateY(0); opacity:1;
+  }
+}

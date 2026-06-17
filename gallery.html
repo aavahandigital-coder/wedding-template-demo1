@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery | Aarav & Priya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+<div class="watermark">
+    AAVAHAN 
+</div>
+  <!-- HEADER light -->
+  <header class="site-header site-header--light" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">A<span class="logo-divider">|</span>P</a>
+      <nav class="nav-links">
+        <a href="index.html"     class="nav-link">HOME</a>
+        <a href="our-story.html" class="nav-link">OUR STORY</a>
+        <a href="events.html"    class="nav-link">EVENTS</a>
+        <a href="gallery.html"   class="nav-link active">GALLERY</a>
+        <a href="venue.html"     class="nav-link">VENUE</a>
+        <a href="rsvp.html"      class="nav-link">RSVP</a>
+      </nav>
+      <button class="btn-music" id="musicBtn">PLAY MUSIC <span class="music-note">♪</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html"     class="nav-link">HOME</a>
+      <a href="our-story.html" class="nav-link">OUR STORY</a>
+      <a href="events.html"    class="nav-link">EVENTS</a>
+      <a href="gallery.html"   class="nav-link active">GALLERY</a>
+      <a href="venue.html"     class="nav-link">VENUE</a>
+      <a href="rsvp.html"      class="nav-link">RSVP</a>
+    </div>
+  </header>
+
+  <!-- ══ GALLERY HEADER ══ -->
+  <section class="gl-header">
+    <h1 class="gl-title" id="glTitle">GALLERY</h1>
+    <div class="gl-ornament" id="glOrn">
+      <span class="gl-orn-line"></span>
+      <span class="gl-orn-icon">&#10022;</span>
+      <span class="gl-orn-line"></span>
+    </div>
+    <p class="gl-sub" id="glSub">A glimpse of our journey so far...</p>
+  </section>
+
+  <!-- ══ FILTER TABS ══ -->
+  <div class="gl-filters" id="glFilters">
+    <button class="gl-filter-btn active" data-filter="all">ALL</button>
+    <button class="gl-filter-btn" data-filter="couple">COUPLE</button>
+    <button class="gl-filter-btn" data-filter="prewedding">PRE WEDDING</button>
+    <button class="gl-filter-btn" data-filter="events">EVENTS</button>
+  </div>
+
+  <!-- ══ PHOTO GRID — 3 columns, matches image 4 ══ -->
+  <!-- Row 1: 3 photos -->
+  <!-- Row 2: 1 tall left + 2 stacked right (special row) -->
+  <!-- Row 3: 1 mid + 2 right -->
+  <section class="gl-grid-wrap">
+    <div class="gl-grid" id="glGrid">
+
+      <!-- Row 1 — 3 equal -->
+      <div class="gl-item gl-item--sq" data-cat="couple" style="--gi:0">
+        <img src="images/gallery-1.jpg" alt="Gallery 1"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+      <div class="gl-item gl-item--sq" data-cat="prewedding" style="--gi:1">
+        <img src="images/gallery-3.jpg" alt="Gallery 2"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+      <div class="gl-item gl-item--sq" data-cat="couple" style="--gi:2">
+        <img src="images/gallery-8.jpg" alt="Gallery 3"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+
+      <!-- Row 2 — tall left, 2 stacked right -->
+      <div class="gl-item gl-item--tall" data-cat="prewedding" style="--gi:3">
+        <img src="images/gallery-4.jpg" alt="Gallery 4"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+      <div class="gl-item gl-item--sq" data-cat="couple" style="--gi:4">
+        <img src="images/gallery-6.jpg" alt="Gallery 5"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+      <div class="gl-item gl-item--sq" data-cat="couple" style="--gi:5">
+        <img src="images/gallery-5.jpg" alt="Gallery 6"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+
+      <!-- Row 3 — 2 middle, 1 right -->
+      <div class="gl-item gl-item--sq" data-cat="events" style="--gi:6">
+        <img src="images/gallery-7.jpg" alt="Gallery 7"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+      <div class="gl-item gl-item--sq" data-cat="couple" style="--gi:7">
+        <img src="images/gallery-2.jpg" alt="Gallery 8"/>
+        <div class="gl-overlay"><span>&#9825;</span></div>
+      </div>
+
+    </div>
+
+    <!-- VIEW MORE MOMENTS button -->
+    <div class="gl-more-wrap">
+      <div class="gl-floral-right"><img src="images/floral-right.png" alt=""/></div>
+      <button class="gl-more-btn gl-sr-up" id="glMoreBtn">
+        VIEW MORE MOMENTS &nbsp;&#9825;
+      </button>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-floral-left"><img src="images/footer-floral-left.png" alt=""/></div>
+    <div class="footer-inner">
+      <div class="footer-col footer-nav gl-sr-up" style="--d:0.2s">
+        <p class="footer-col-title">NAVIGATION</p>
+        <a href="index.html">Home</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="venue.html">Venue</a>
+        <a href="rsvp.html">RSVP</a>
+      </div>
+      <div class="footer-col footer-center gl-sr-up" style="--d:0s">
+        <div class="footer-logo">A<span>|</span>P</div>
+        <p class="footer-names">AARAV &amp; PRIYA</p>
+        <p class="footer-date">20 . 12 . 2026</p>
+        <div class="footer-heart">&#9825;</div>
+        <p class="footer-social-title">STAY CONNECTED</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="20" height="12" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-contact gl-sr-up" style="--d:0.4s">
+        <p class="footer-col-title">GET IN TOUCH</p>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.92 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.99 5.99l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>hello@aaravpriya.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Bangalore, India</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-floral-right"><img src="images/footer-floral-right.png" alt=""/></div>
+    <div class="footer-bottom"><p>© 2026 Aarav &amp; Priya. All Rights Reserved.</p></div>
+    <section class="aavahan-promo">
+    <h2>✨ Crafted by AAVAHAN Digital</h2>
+
+    <p>
+        We specialize in creating elegant digital experiences for life's
+        special moments.
+    </p>
+
+    <div class="services-list">
+        <span>💍 Wedding Websites</span>
+        <span>🎉 Engagement Invitations</span>
+        <span>🏠 Housewarming Invitations</span>
+        <span>👶 Baby Shower Invitations</span>
+        <span>🎥 Invitation Videos</span>
+        <span>📱 Digital Invitations</span>
+    </div>
+</section>
+  </footer>
+
+  <audio id="bgMusic" loop><source src="audio/wedding-music.mp3" type="audio/mpeg"></audio>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+  <a href="https://www.instagram.com/aavahan.digital"
+   target="_blank"
+   class="aavahan-float">
+   ✨ Create Your Invitation Website
+</a>
+</body>
+</html>

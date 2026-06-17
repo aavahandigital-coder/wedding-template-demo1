@@ -1,0 +1,306 @@
+/* ===================================================
+   rsvp.css  —  wedding-website/css/rsvp.css
+=================================================== */
+
+body { opacity:0; transition:opacity 0.55s ease; }
+body.page-ready { opacity:1; }
+body.page-out   { opacity:0!important; transition:opacity 0.45s ease!important; }
+
+/* ─── PAGE ──────────────────────────────────────── */
+.rp-page {
+  background: var(--cream);
+  padding-top: var(--header-h);
+  padding-bottom: 0;
+}
+
+/* ─── HEADER ────────────────────────────────────── */
+.rp-header {
+  text-align: center;
+  padding: 56px 40px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* "KINDLY RSVP" */
+.rp-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  color: var(--text-dark);
+  line-height: 1;
+  opacity: 0;
+  transform: translateY(-28px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1) 0.2s,
+              transform 0.9s cubic-bezier(0.22,1,0.36,1) 0.2s;
+}
+.rp-title.show { opacity:1; transform:translateY(0); }
+
+/* Ornament */
+.rp-ornament {
+  display: flex; align-items: center; gap:10px;
+  opacity:0; transition: opacity 0.5s ease 0.8s;
+}
+.rp-ornament.show { opacity:1; }
+.rp-orn-line {
+  display:block; height:1px; background:var(--gold);
+  width:0; transition: width 0.9s cubic-bezier(0.22,1,0.36,1) 0.85s;
+}
+.rp-ornament.show .rp-orn-line { width:44px; }
+.rp-orn-icon {
+  font-size:0.9rem; color:var(--gold);
+  opacity:0; transition: opacity 0.5s ease 1.5s;
+}
+.rp-ornament.show .rp-orn-icon { opacity:1; }
+
+.rp-sub {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--text-light);
+  letter-spacing: 0.04em;
+  opacity: 0;
+  transition: opacity 0.8s ease 0.9s;
+}
+.rp-sub.show { opacity:1; }
+
+.rp-heart {
+  font-size: 1rem; color: var(--gold);
+  opacity:0; transition: opacity 0.7s ease 1.2s;
+}
+.rp-heart.show { opacity:1; }
+
+/* ─── FORM WRAP ─────────────────────────────────── */
+.rp-form-wrap {
+  position: relative;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 32px 20px;
+}
+
+/* Floral corners */
+.rp-floral-tl {
+  position: absolute;
+  top: -20px; left: -10px;
+  width: 130px;
+  opacity: 0.24;
+  pointer-events: none;
+}
+.rp-floral-tl img { object-fit:contain; }
+.rp-floral-br {
+  position: absolute;
+  bottom: 0; right: -10px;
+  width: 130px;
+  opacity: 0.24;
+  pointer-events: none;
+  transform: rotate(180deg);
+}
+.rp-floral-br img { object-fit:contain; }
+
+/* ─── FORM CARD ─────────────────────────────────── */
+.rp-form-card {
+  background: var(--white);
+  border: 1px solid rgba(184,148,42,0.2);
+  border-radius: 4px;
+  padding: 40px 40px;
+  position: relative;
+  z-index: 1;
+  /* Animation */
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1) 0.4s,
+              transform 0.9s cubic-bezier(0.22,1,0.36,1) 0.4s;
+}
+.rp-form-card.show { opacity:1; transform:translateY(0); }
+
+/* ── Field ── */
+.rp-field {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.rp-label {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: var(--text-mid);
+  text-transform: uppercase;
+}
+.rp-input {
+  width: 100%;
+  padding: 11px 14px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--text-dark);
+  background: var(--cream);
+  border: 1px solid rgba(184,148,42,0.25);
+  border-radius: 3px;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+.rp-input::placeholder { color: var(--text-light); }
+.rp-input:focus { border-color: var(--gold); }
+
+/* Two-column row */
+.rp-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+/* Radio buttons */
+.rp-radios {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 4px;
+}
+.rp-radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  cursor: pointer;
+  user-select: none;
+}
+/* Hide native radio */
+.rp-radio-label input[type="radio"] { display:none; }
+/* Custom circle */
+.rp-radio-custom {
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(184,148,42,0.4);
+  background: var(--cream);
+  flex-shrink: 0;
+  position: relative;
+  transition: border-color 0.2s;
+}
+.rp-radio-label input[type="radio"]:checked + .rp-radio-custom {
+  border-color: var(--gold);
+  background: var(--gold);
+}
+.rp-radio-label input[type="radio"]:checked + .rp-radio-custom::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%,-50%);
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* Select */
+.rp-select-wrap {
+  position: relative;
+}
+.rp-select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding-right: 36px;
+}
+.rp-select-arrow {
+  position: absolute;
+  right: 12px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+/* Textarea */
+.rp-textarea {
+  height: 110px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+/* Submit button */
+.rp-submit-wrap { text-align: center; margin-top: 8px; }
+.rp-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--gold);
+  border: none;
+  padding: 15px 52px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: background 0.25s;
+}
+.rp-submit-btn:hover { background: #a07a1f; }
+
+/* ─── QUOTE BELOW FORM ──────────────────────────── */
+.rp-quote {
+  text-align: center;
+  padding: 60px 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+.rp-quote-mark {
+  font-family: var(--font-serif);
+  font-size: 5rem;
+  color: var(--gold);
+  line-height: 0.35;
+  opacity: 0.65;
+  display: block;
+  margin-bottom: 14px;
+}
+.rp-quote-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--text-mid);
+  line-height: 1.55;
+}
+.rp-quote-heart {
+  font-size: 1rem;
+  color: var(--gold);
+  display: block;
+  margin-top: 6px;
+}
+
+/* ─── SCROLL-REVEAL ─────────────────────────────── */
+.rp-sr-up {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1) var(--d,0s),
+              transform 0.9s cubic-bezier(0.22,1,0.36,1) var(--d,0s);
+}
+.rp-sr-up.visible { opacity:1; transform:translateY(0); }
+
+/* ─── ANIM UP ───────────────────────────────────── */
+.rp-anim-up {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1) 0.4s,
+              transform 0.9s cubic-bezier(0.22,1,0.36,1) 0.4s;
+}
+.rp-anim-up.show { opacity:1; transform:translateY(0); }
+
+/* ─── RESPONSIVE ────────────────────────────────── */
+@media (max-width: 768px) {
+  .rp-header { padding:40px 24px 28px; }
+  .rp-form-wrap { padding:0 20px 20px; }
+  .rp-form-card { padding:28px 22px; }
+  .rp-row { grid-template-columns:1fr; gap:0; }
+  .rp-floral-tl, .rp-floral-br { width:90px; }
+  .rp-quote { padding:40px 24px 50px; }
+}
